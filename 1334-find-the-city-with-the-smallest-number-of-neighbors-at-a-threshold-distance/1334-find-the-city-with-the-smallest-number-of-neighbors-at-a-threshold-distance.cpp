@@ -23,7 +23,7 @@ public:
             for(int j=0;j<n;j++){
                 if(i!=j && dist[i][j]<=distanceThreshold) cnt++;
             }
-            if(mincnt>=cnt){
+            if(cnt<=mincnt){
                 mincnt = cnt;
                 city = i;
             }
