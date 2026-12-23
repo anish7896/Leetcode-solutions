@@ -2,7 +2,6 @@ class Solution {
 public:
     int minimumOperations(vector<int>& nums, int start, int goal) {
         if(start==goal) return 0;
-        if(start<0 || start>1000) return -1;
         unordered_set<int> st;
         queue<pair<int, int>> q;
         q.push({start, 0});
