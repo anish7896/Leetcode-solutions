@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anish7896/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/anish7896/Leetcode-solutions/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2007-find-original-array-from-doubled-array](https://github.com/anish7896/Leetcode-solutions/tree/master/2007-find-original-array-from-doubled-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anish7896/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2059-minimum-operations-to-convert-number](https://github.com/anish7896/Leetcode-solutions/tree/master/2059-minimum-operations-to-convert-number) |
 | [2104-sum-of-subarray-ranges](https://github.com/anish7896/Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/anish7896/Leetcode-solutions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/anish7896/Leetcode-solutions/tree/master/1927-sum-game) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/anish7896/Leetcode-solutions/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anish7896/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anish7896/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anish7896/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/anish7896/Leetcode-solutions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2147-number-of-ways-to-divide-a-long-corridor](https://github.com/anish7896/Leetcode-solutions/tree/master/2147-number-of-ways-to-divide-a-long-corridor) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/anish7896/Leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/anish7896/Leetcode-solutions/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2007-find-original-array-from-doubled-array](https://github.com/anish7896/Leetcode-solutions/tree/master/2007-find-original-array-from-doubled-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anish7896/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/anish7896/Leetcode-solutions/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2262-total-appeal-of-a-string](https://github.com/anish7896/Leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2747-count-zero-request-servers](https://github.com/anish7896/Leetcode-solutions/tree/master/2747-count-zero-request-servers) |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/anish7896/Leetcode-solutions/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1854-maximum-population-year](https://github.com/anish7896/Leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/anish7896/Leetcode-solutions/tree/master/1857-largest-color-value-in-a-directed-graph) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anish7896/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/anish7896/Leetcode-solutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/anish7896/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Prefix Sum
